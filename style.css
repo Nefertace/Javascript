@@ -1,0 +1,158 @@
+ /* Config Geral*/
+* {
+    padding: 0;
+    margin: 0;
+    font-family: Tahoma;
+    color: #000000;
+    /*-webkit-text-stroke-width: 1px;
+    -webkit-text-stroke-color:rgb(20, 20, 15) - - - configuração para contorno na fonte. em cima especificando o tamanho
+    da borda da letra e a de baixo informando a cor da letra*/
+    box-sizing: border-box;
+}
+ 
+body {
+  background: linear-gradient(135deg,
+
+    #b806ff8e 33%,
+    #ff00aa63 66%
+  );
+
+}
+
+
+
+button {
+    background-color: #FDFDFD;
+    color: #c300ff;
+    border: 2px solid #000000;
+    padding: .3rem .6rem;
+    font-size: 1rem;
+    cursor: pointer;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    transition: 0.4s;
+}
+
+button:hover {
+    background-color: #ae00ff;
+
+}
+
+button:hover > i {
+    color: #fff; 
+}
+
+button {
+    color: #a200ff;
+    font-weight: bold;
+    pointer-events: none;
+}
+
+input,
+select {
+    padding: 0.25rem 0.5rem;
+}
+
+.hide {
+    display: none ;
+}
+
+/* cabeçalho do caralho - - informando a margen e o limite maximo - geralmente 1 Rem é = a 16px
+(quando ha . antes do rem ex: .3rem significa 0.3 rem)  
+indicando tambem o container onde fica os demais elentros*/
+.todo-container {
+    max-width: 450px;
+    margin: 3rem auto 0;
+    background-color: #fdfdfd;
+    padding: 1.5rem;
+    border-radius: 15px;
+}
+
+.todo-container {
+    text-align: center;
+    padding: 0 1rem 1rem
+    border-bottom:1px solid #ccc;
+}
+
+/* todo form*/
+
+#todo-form p,
+#edit-form p {
+    margin-bottom: .5rem;
+    font-weight: bold;
+}
+
+.form-control {
+    display: flex;
+}
+
+.form-control input{
+    margin-right: .3rem;
+}
+
+#cancel-edit-btn {
+    margin-top: 1rem;
+}
+
+#toolbar {
+    padding: 1rem;
+    border-bottom: 1px solid #ccc;
+    display: flex;
+
+}
+
+#toolbar h4 {
+    margin-bottom: .5rem;
+}
+
+#search {
+    border-right: 1px solid #ccc;
+    padding-right: 1rem;
+    margin-right: 1rem;
+    width: 65%;
+}
+
+#search form{
+    display: flex;
+}
+
+#search input{
+    width: 100% ;
+    margin-right: .3rem;
+}
+
+#filter {
+    width: 35%;
+    display: flex;
+    flex-direction: column;
+}
+
+#filter select  {
+    flex: 1;
+}
+
+/* todo list */
+.todo{
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    padding: 1rem;
+    border-bottom: 1px solid #ddd;
+    transition: .3s;
+}
+
+.todo h3{
+    flex: 1;
+    font-size: .9rem;
+}
+
+.done{
+    background-color: #395169;
+}
+
+.done h3{
+color: #fff;
+text-decoration: line-through;
+font-style: italic;
+}
