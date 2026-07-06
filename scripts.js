@@ -43,14 +43,14 @@ function saveTodo(text) {
   todoInput.focus();
 }
 
-// ✅ Alterna modo edição
+// Alterna modo edição
 function toggleForms() {
   editForm.classList.toggle("hide");
   todoForm.classList.toggle("hide");
   todoList.classList.toggle("hide");
 }
 
-// ✅ Atualizar tarefa
+// Atualizar tarefa
 function updateTodo(text) {
   const todos = document.querySelectorAll(".todo");
 
@@ -63,7 +63,7 @@ function updateTodo(text) {
   });
 }
 
-// ✅ Buscar tarefa
+// Buscar tarefa
 function getSearchTodos(value) {
   const todos = document.querySelectorAll(".todo");
 
@@ -78,7 +78,7 @@ function getSearchTodos(value) {
   });
 }
 
-// ✅ Filtrar tarefas
+// Filtrar 
 function filterTodos(filterValue) {
   const todos = document.querySelectorAll(".todo");
 
@@ -105,7 +105,7 @@ function filterTodos(filterValue) {
 
 //// EVENTOS ////
 
-// Adicionar
+// Adicionar na listagem
 todoForm.addEventListener("submit", (e) => {
   e.preventDefault();
 
@@ -116,7 +116,7 @@ todoForm.addEventListener("submit", (e) => {
   }
 });
 
-// Clique geral (delegação)
+// Clique geral
 document.addEventListener("click", (e) => {
   const target = e.target;
   const parentEl = target.closest(".todo");
@@ -129,12 +129,12 @@ document.addEventListener("click", (e) => {
     todoTitle = parentEl.querySelector("h3").innerText;
   }
 
-  // ✅ Finalizar
+  // Finalizar
   if (target.classList.contains("finish-todo") || target.parentElement.classList.contains("finish-todo")) {
     parentEl.classList.toggle("done");
   }
 
-  // ✅ Editar
+  // Editar
   if (target.classList.contains("edit-todo") || target.parentElement.classList.contains("edit-todo")) {
     toggleForms();
 
@@ -142,7 +142,7 @@ document.addEventListener("click", (e) => {
     oldInputValue = todoTitle;
   }
 
-  // ✅ Remover
+  // Remover
   if (target.classList.contains("remove-todo") || target.parentElement.classList.contains("remove-todo")) {
     parentEl.remove();
   }
@@ -186,4 +186,3 @@ filterSelect.addEventListener("change", (e) => {
 
   filterTodos(value);
 });
-``
