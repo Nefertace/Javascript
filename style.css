@@ -46,7 +46,6 @@ button:hover > i {
 button {
     color: #a200ff;
     font-weight: bold;
-    pointer-events: none;
 }
 
 input,
@@ -71,7 +70,7 @@ indicando tambem o container onde fica os demais elentros*/
 
 .todo-container {
     text-align: center;
-    padding: 0 1rem 1rem
+    padding: 0 1rem 1rem;
     border-bottom:1px solid #ccc;
 }
 
